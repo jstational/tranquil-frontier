@@ -1,4 +1,4 @@
-package tf.world.blocks.distribution.power;
+package tf.blocks.distribution.power;
 
 import mindustry.world.blocks.power.*;
 import mindustry.gen.Building;
