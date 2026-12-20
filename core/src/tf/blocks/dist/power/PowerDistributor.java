@@ -3,11 +3,16 @@ package tf.blocks.distribution.power;
 import mindustry.world.blocks.power.*;
 import mindustry.gen.Building;
 
-public class PowerDistibutor extends PowerBlock {
+// supplies power to every block in range
+public class PowerDistributor extends PowerBlock {
     public float range;
     public float tranferCap;
 
+    public PowerDistibutor(String name) {
+        super(name);
+    }
+
     public class PowerDistributorBuild extends Building {
-        public PowerDistributor block;
+        transient PowerDistributor block;
     }
 }
