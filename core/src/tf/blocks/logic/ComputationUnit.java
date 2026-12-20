@@ -16,7 +16,6 @@ public class ComputationUnit extends Block {
     }
 
     public class ComputationUnitBuild extends Building {
-        transient ComputationUnit block;
         public Seq<CompUnitModule> modules;
 
         public Texecutor executor;

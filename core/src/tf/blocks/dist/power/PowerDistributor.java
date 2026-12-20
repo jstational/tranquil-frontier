@@ -5,14 +5,12 @@ import mindustry.gen.Building;
 
 // supplies power to every block in range
 public class PowerDistributor extends PowerBlock {
-    public float range;
+    public int range;
     public float tranferCap;
 
     public PowerDistibutor(String name) {
         super(name);
     }
 
-    public class PowerDistributorBuild extends Building {
-        transient PowerDistributor block;
-    }
+    public class PowerDistributorBuild extends Building {}
 }
